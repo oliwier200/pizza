@@ -1,0 +1,35 @@
+body { font-family: sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+.main-container { min-height: 100vh; padding-bottom: 50px; }
+
+/* Navbar */
+.navbar { background-color: #333; overflow: hidden; padding: 0 20px; }
+.navbar a { float: left; display: block; color: white; text-align: center; padding: 14px 16px; text-decoration: none; }
+.navbar a:hover { background-color: #ddd; color: black; }
+.navbar a.active { background-color: tomato; color: white; }
+
+/* Menu Section */
+.menu-section { padding: 20px; max-width: 1200px; margin: 0 auto; }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+.product-card { background: white; padding: 15px; text-align: center; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.img-placeholder { background: #ddd; height: 100px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; color: #666; }
+.product-card button { background: tomato; color: white; border: none; padding: 8px 15px; cursor: pointer; border-radius: 4px; margin-top: 10px; }
+.product-card button:hover { background: #d94334; }
+
+/* Cart Page */
+.cart-section { background: white; padding: 20px; max-width: 800px; margin: 20px auto; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.cart-item { display: flex; justify-content: space-between; border-bottom: 1px solid #eee; padding: 8px 0; font-size: 0.9em; }
+.cart-item button { background: red; color: white; border: none; padding: 5px 10px; cursor: pointer; margin-left: 10px; border-radius: 4px; }
+.cart-total { font-weight: bold; margin: 15px 0; text-align: right; font-size: 1.2em; }
+.order-form input, .order-form textarea { width: 100%; margin-bottom: 10px; padding: 8px; box-sizing: border-box; }
+.btn-order { width: 100%; background: green; color: white; padding: 12px; border: none; font-weight: bold; cursor: pointer; }
+
+/* Reservation & Contact */
+.page-content { max-width: 800px; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.reservation-form label { display: block; margin-top: 10px; font-weight: bold; }
+.reservation-form input, .reservation-form select { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+.contact-info p { font-size: 1.1em; line-height: 1.6; }
+
+/* My Orders & Admin */
+.order-card, .admin-item { background: #fff; border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+.order-card h3 { margin-top: 0; color: tomato; }
+.login-box { max-width: 400px; margin: 50px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
